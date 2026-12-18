@@ -1,0 +1,19 @@
+TILE ADJACENCY, LEARNED
+=======================
+
+2 distinct (sheet, a, dir, b) keys.
+Per-sheet pairs are same-sheet only; the cross-sheet links
+below them are the separate graph. Every adjacency is counted twice,
+once from each end, so freq[A][E][B] == freq[B][W][A].
+A direction's percentages are of THAT direction's total.
+
+
+--- sheet 0: map251.dmi --- 2 observations, 2 pairs
+    ids: 0=""  
+
+  tile 0    ""   2 obs   self 100.0%
+      NE       1 :  0=1(100%)
+      SW       1 :  0=1(100%)
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 0                   

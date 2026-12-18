@@ -1,0 +1,40 @@
+runtime error: Division by zero
+proc name: Full (/client/proc/Full)
+  usr: Guest-2008447519 (/mob/player)
+  src: Guest-2008447519 (/client)
+  usr.loc: null
+  call stack:
+Guest-2008447519 (/client): Full()
+Guest-2008447519 (/mob/player): Login()
+runtime error: Division by zero
+proc name: Full (/client/proc/Full)
+  usr: Guest-2008447519 (/mob/player)
+  src: Guest-2008447519 (/client)
+  usr.loc: null
+  call stack:
+Guest-2008447519 (/client): Full()
+Guest-2008447519 (/mob/player): Login()
+runtime error: Division by zero
+proc name: Full (/client/proc/Full)
+  usr: Guest-2008447519 (/mob/player)
+  src: Guest-2008447519 (/client)
+  usr.loc: null
+  call stack:
+Guest-2008447519 (/client): Full()
+Guest-2008447519 (/mob/player): Login()
+runtime error: Division by zero
+proc name: Full (/client/proc/Full)
+  usr: Guest-2008447519 (/mob/player)
+  src: Guest-2008447519 (/client)
+  usr.loc: null
+  call stack:
+Guest-2008447519 (/client): Full()
+Guest-2008447519 (/mob/player): Login()
+runtime error: Division by zero
+proc name: Full (/client/proc/Full)
+  usr: Guest-2008447519 (/mob/player)
+  src: Guest-2008447519 (/client)
+  usr.loc: null
+  call stack:
+Guest-2008447519 (/client): Full()
+Guest-2008447519 (/mob/player): Login()

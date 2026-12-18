@@ -1,0 +1,122 @@
+macro "macro"
+	elem 
+		name = "West"
+		command = "downkey 2"
+	elem 
+		name = "West+UP"
+		command = "upkey 2"
+	elem 
+		name = "North"
+		command = "downkey 1"
+	elem 
+		name = "North+UP"
+		command = "upkey 1"
+	elem 
+		name = "East"
+		command = "downkey 4"
+	elem 
+		name = "East+UP"
+		command = "upkey 4"
+	elem 
+		name = "South"
+		command = "downkey 3"
+	elem 
+		name = "South+UP"
+		command = "upkey 3"
+	elem 
+		name = "1"
+	elem 
+		name = "2"
+	elem 
+		name = "3"
+	elem 
+		name = "4"
+	elem 
+		name = "5"
+	elem 
+		name = "6"
+	elem 
+		name = "7"
+	elem 
+		name = "8"
+	elem 
+		name = "9"
+	elem 
+		name = "E"
+	elem 
+		name = "I"
+	elem 
+		name = "O"
+	elem 
+		name = "Q"
+	elem 
+		name = "R"
+	elem 
+		name = "T"
+	elem 
+		name = "U"
+	elem 
+		name = "W"
+	elem 
+		name = "Y"
+	elem 
+		name = "ALT+F4"
+		command = ".quit"
+
+
+window "Default"
+	elem "Default"
+		type = MAIN
+		pos = 281,0
+		size = 640x480
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = none
+		is-default = true
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-resize = false
+		macro = "macro"
+		menu = "menu"
+		outer-size = 654x514
+	elem "child01"
+		type = CHILD
+		pos = 0,0
+		size = 640x480
+		anchor1 = 0,0
+		anchor2 = 100,100
+		background-color = none
+		saved-params = ""
+		left = "Mapa"
+		is-vert = true
+
+window "Mapa"
+	elem "Mapa"
+		type = MAIN
+		pos = 281,0
+		size = 500x500
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #000000
+		saved-params = "pos;size;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+		outer-size = 514x514
+		inner-size = 500x500
+	elem "mapBC"
+		type = MAP
+		pos = 0,0
+		size = 500x500
+		anchor1 = 0,0
+		anchor2 = 100,100
+		background-color = #080808
+		is-default = true
+		saved-params = "zoom;letterbox;zoom-mode"
+		letterbox = false
+		zoom = 1
+

@@ -1,0 +1,764 @@
+macro "macro"
+	elem 
+		name = "Return"
+	elem 
+		name = "West"
+		command = "downkey 2"
+	elem 
+		name = "West+UP"
+		command = "upkey 2"
+	elem 
+		name = "North"
+		command = "downkey 1"
+	elem 
+		name = "North+UP"
+		command = "upkey 1"
+	elem 
+		name = "East"
+		command = "downkey 4"
+	elem 
+		name = "East+UP"
+		command = "upkey 4"
+	elem 
+		name = "South"
+		command = "downkey 3"
+	elem 
+		name = "South+UP"
+		command = "upkey 3"
+	elem 
+		name = "1"
+		command = "go 1"
+	elem 
+		name = "2"
+		command = "go 2"
+	elem 
+		name = "3"
+		command = "go 3"
+	elem 
+		name = "4"
+		command = "go 4"
+	elem 
+		name = "5"
+		command = "go 5"
+	elem 
+		name = "6"
+		command = "go 6"
+	elem 
+		name = "7"
+		command = "go 7"
+	elem 
+		name = "8"
+		command = "go 8"
+	elem 
+		name = "9"
+		command = "go 9"
+	elem 
+		name = "E"
+		command = "go2 3"
+	elem 
+		name = "I"
+		command = "go2 8"
+	elem 
+		name = "O"
+		command = "go2 9"
+	elem 
+		name = "Q"
+		command = "go2 1"
+	elem 
+		name = "R"
+		command = "go2 4"
+	elem 
+		name = "T"
+		command = "go2 5"
+	elem 
+		name = "U"
+		command = "go2 7"
+	elem 
+		name = "W"
+		command = "go2 2"
+	elem 
+		name = "Y"
+		command = "go2 6"
+	elem 
+		name = "ALT+F4"
+		command = ".quit"
+
+
+window "BAN"
+	elem "BAN"
+		type = MAIN
+		pos = 281,0
+		size = 337x533
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #00bebe
+		is-visible = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+	elem "button22"
+		type = BUTTON
+		pos = 19,490
+		size = 300x33
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		font-family = "System"
+		background-color = #00afaf
+		saved-params = ""
+		text = "Aplicar"
+		command = "janelas banEXE"
+		is-flat = true
+	elem "button5"
+		type = BUTTON
+		pos = 316,0
+		size = 21x21
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #00afaf
+		saved-params = ""
+		text = "X"
+		command = "janelas closeb"
+		is-flat = true
+	elem "child1"
+		type = CHILD
+		pos = 0,22
+		size = 337x384
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = "splitter"
+		left = "BAN2"
+		is-vert = false
+	elem "ban03"
+		type = INPUT
+		pos = 180,462
+		size = 120x20
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		border = sunken
+		saved-params = ""
+	elem "ban01"
+		type = INPUT
+		pos = 37,462
+		size = 120x20
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		border = sunken
+		saved-params = ""
+	elem "ban02"
+		type = LABEL
+		pos = 8,412
+		size = 320x23
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		font-family = "System"
+		background-color = #00bebe
+		saved-params = ""
+		text = "No banco: 100.200.000     Com você: 200"
+	elem "label10"
+		type = LABEL
+		pos = 8,437
+		size = 320x23
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		font-family = "System"
+		background-color = #00bebe
+		saved-params = ""
+		text = "Guardar gold                 Retirar gold"
+
+window "BAN2"
+	elem "BAN2"
+		type = MAIN
+		pos = 281,0
+		size = 320x704
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+		can-scroll = vertical
+	elem "mapJ654758"
+		type = MAP
+		pos = 0,0
+		size = 320x704
+		anchor1 = 0,0
+		anchor2 = 100,100
+		saved-params = "zoom;letterbox;zoom-mode"
+		zoom = 1
+
+window "LOJA"
+	elem "LOJA"
+		type = MAIN
+		pos = 281,0
+		size = 337x599
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #ffffff
+		is-visible = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		image-mode = tile
+		transparent-color = #00fe00
+		macro = "macro"
+	elem "label7"
+		type = LABEL
+		pos = 0,32
+		size = 337x567
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #a08364
+		saved-params = ""
+		text = ""
+	elem "label6"
+		type = LABEL
+		pos = 0,451
+		size = 337x2
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #808080
+		saved-params = ""
+		text = ""
+	elem "labelG8182"
+		type = LABEL
+		pos = 12,462
+		size = 313x132
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		font-family = "System"
+		background-color = #a08364
+		saved-params = ""
+		text = ""
+		align = top-left
+		text-wrap = true
+	elem "button22"
+		type = BUTTON
+		pos = 81,414
+		size = 90x28
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		font-family = "System"
+		background-color = #00bebe
+		saved-params = ""
+		text = "Comprar"
+		command = "janelas loja2perg2comp"
+	elem "button5"
+		type = BUTTON
+		pos = 316,0
+		size = 21x21
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		text-color = #ffffff
+		background-color = #ff0000
+		saved-params = ""
+		text = ""
+		command = "janelas closeloja"
+		is-flat = true
+	elem "child1"
+		type = CHILD
+		pos = 0,32
+		size = 337x352
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = "splitter"
+		left = "LOJA2"
+		is-vert = false
+	elem "lojanuma"
+		type = INPUT
+		pos = 8,414
+		size = 70x28
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		border = sunken
+		saved-params = ""
+	elem "lolo2"
+		type = LABEL
+		pos = 8,390
+		size = 195x23
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		font-family = "System"
+		background-color = #a08364
+		saved-params = ""
+		text = "Seu dinheiro: 150"
+		align = left
+
+window "LOJA2"
+	elem "LOJA2"
+		type = MAIN
+		pos = 281,0
+		size = 320x704
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+		can-scroll = vertical
+	elem "mapH2293030"
+		type = MAP
+		pos = 0,0
+		size = 320x704
+		anchor1 = 0,0
+		anchor2 = 100,100
+		saved-params = "zoom;letterbox;zoom-mode"
+		zoom = 1
+
+window "LOJA3"
+	elem "LOJA3"
+		type = MAIN
+		pos = 281,0
+		size = 320x704
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+		can-scroll = vertical
+	elem "mapGF93857"
+		type = MAP
+		pos = 0,0
+		size = 320x704
+		anchor1 = 0,0
+		anchor2 = 100,100
+		saved-params = "zoom;letterbox;zoom-mode"
+		zoom = 1
+
+window "Mapa"
+	elem "Mapa"
+		type = MAIN
+		pos = 281,0
+		size = 500x500
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #000000
+		saved-params = "pos;size;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+		outer-size = 514x514
+		inner-size = 500x500
+	elem "mapBC"
+		type = MAP
+		pos = 0,0
+		size = 500x500
+		anchor1 = 0,0
+		anchor2 = 100,100
+		background-color = #080808
+		is-default = true
+		saved-params = "zoom;letterbox;zoom-mode"
+		letterbox = false
+		zoom = 1
+
+window "Party"
+	elem "Party"
+		type = MAIN
+		pos = 281,0
+		size = 342x294
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #b2b2b2
+		is-visible = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		image-mode = tile
+		transparent-color = #00fe00
+		macro = "macro"
+	elem "label11"
+		type = LABEL
+		pos = 0,32
+		size = 342x262
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #969696
+		saved-params = ""
+		text = ""
+	elem "label12"
+		type = LABEL
+		pos = 19,40
+		size = 304x20
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #969696
+		saved-params = ""
+		text = "Nome do grupo:"
+	elem "button8"
+		type = BUTTON
+		pos = 19,261
+		size = 60x20
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #00ff99
+		saved-params = "is-checked"
+		text = "Criar"
+		command = "CriarParty"
+	elem "button7"
+		type = BUTTON
+		pos = 141,261
+		size = 60x20
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #00ff99
+		saved-params = "is-checked"
+		text = "Sair"
+		command = "SairParty"
+	elem "button4"
+		type = BUTTON
+		pos = 202,261
+		size = 60x20
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #00ff99
+		saved-params = "is-checked"
+		text = "Convidar"
+		command = "ConvidarParty"
+	elem "button3"
+		type = BUTTON
+		pos = 263,261
+		size = 60x20
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #00ff99
+		is-visible = false
+		saved-params = "is-checked"
+		text = "Expulsar"
+		command = ""
+	elem "button2"
+		type = BUTTON
+		pos = 80,261
+		size = 60x20
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #00ff99
+		is-visible = false
+		saved-params = "is-checked"
+		text = "Delegar"
+		command = ""
+	elem "label9"
+		type = LABEL
+		pos = 19,123
+		size = 304x128
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #c0c0c0
+		border = line
+		saved-params = ""
+		text = ""
+	elem "label5"
+		type = LABEL
+		pos = 19,101
+		size = 304x20
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #969696
+		saved-params = ""
+		text = "Componentes do grupo"
+	elem "label3"
+		type = LABEL
+		pos = 19,62
+		size = 304x26
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #c0c0c0
+		border = line
+		saved-params = ""
+		text = ""
+
+window "Skill"
+	elem "Skill"
+		type = MAIN
+		pos = 281,0
+		size = 372x570
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #010305
+		is-visible = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		image-mode = tile
+		transparent-color = #00fe00
+		macro = "macro"
+	elem "mapU5KD"
+		type = MAP
+		pos = 0,32
+		size = 372x192
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #ffff00
+		saved-params = "zoom;letterbox;zoom-mode"
+		zoom = 1
+	elem "map9723OP"
+		type = MAP
+		pos = 0,224
+		size = 372x346
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #ffffff
+		saved-params = "zoom;letterbox;zoom-mode"
+		zoom = 1
+
+window "Default"
+	elem "Default"
+		type = MAIN
+		pos = 281,0
+		size = 800x600
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #00ffff
+		is-default = true
+		saved-params = "pos;size;is-minimized;is-maximized"
+		on-size = ".winset \"Default.pos=0,0\""
+		title = "Wise"
+		titlebar = false
+		statusbar = false
+		can-minimize = false
+		can-resize = false
+		image-mode = tile
+		transparent-color = #03fe02
+		macro = "macro"
+		outer-size = 814x614
+		inner-size = 800x600
+	elem "label44"
+		type = LABEL
+		pos = 0,0
+		size = 800x600
+		anchor1 = 0,0
+		anchor2 = 100,100
+		background-color = #ff0000
+		saved-params = ""
+		text = ""
+	elem "XTEXT2"
+		type = LABEL
+		pos = 366,460
+		size = 434x140
+		anchor1 = 100,100
+		anchor2 = -1,-1
+		background-color = none
+		saved-params = ""
+		text = ""
+	elem "child01"
+		type = CHILD
+		pos = 0,0
+		size = 800x600
+		anchor1 = 0,0
+		anchor2 = 100,100
+		background-color = none
+		saved-params = ""
+		left = "Mapa"
+		is-vert = true
+	elem "3FOCUS"
+		type = LABEL
+		pos = 62,44
+		size = 90x30
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = none
+		is-visible = false
+		border = line
+		saved-params = ""
+		text = "FOCUS"
+
+window "XTEXT"
+	elem "XTEXT"
+		type = MAIN
+		pos = 281,0
+		size = 434x140
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #666633
+		is-visible = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+	elem "label2"
+		type = LABEL
+		pos = 0,0
+		size = 434x140
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #009900
+		border = line
+		saved-params = ""
+		text = ""
+	elem "label1"
+		type = LABEL
+		pos = 105,0
+		size = 329x28
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #996633
+		border = line
+		saved-params = ""
+		text = ""
+	elem "button10"
+		type = BUTTON
+		pos = 54,0
+		size = 54x28
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #996633
+		border = line
+		saved-params = "is-checked"
+		text = "OLÁ"
+		command = "falando2 OLÁ"
+		is-flat = true
+	elem "button6"
+		type = BUTTON
+		pos = 27,0
+		size = 28x28
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #996633
+		border = line
+		saved-params = "is-checked"
+		text = ">"
+		command = "falando2 gm"
+		is-flat = true
+	elem "button32"
+		type = BUTTON
+		pos = 0,0
+		size = 28x28
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #996633
+		border = line
+		saved-params = "is-checked"
+		text = "X"
+		command = "XTEXT"
+		is-flat = true
+	elem "button1"
+		type = BUTTON
+		pos = 330,71
+		size = 52x20
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #996633
+		border = line
+		saved-params = "is-checked"
+		text = "Enviar"
+		command = "SENDTXT"
+		is-flat = true
+	elem "label8"
+		type = LABEL
+		pos = 173,50
+		size = 87x20
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #009900
+		saved-params = ""
+		text = "Texto para Global"
+	elem "input4"
+		type = INPUT
+		pos = 51,71
+		size = 275x24
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		border = line
+		saved-params = ""
+		no-command = true
+
+window "confi"
+	elem "confi"
+		type = MAIN
+		pos = 281,0
+		size = 448x288
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		is-visible = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = "Configurações"
+		statusbar = false
+	elem "label34"
+		type = LABEL
+		pos = 14,18
+		size = 208x20
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		border = line
+		saved-params = ""
+		text = "Abrir janela mapa"
+
+window "gmgo"
+	elem "gmgo"
+		type = MAIN
+		pos = 281,0
+		size = 320x355
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		is-visible = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = "--- -- - GM - -- ---"
+		statusbar = false
+		can-minimize = false
+		can-resize = false
+	elem "info1"
+		type = INFO
+		pos = 0,0
+		size = 320x355
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		font-family = "Calibri"
+		drop-zone = false
+		saved-params = ""
+		tab-background-color = #ffffff
+		tab-font-family = "Calibri"
+		allow-html = false
+
+window "window1"
+	elem "window1"
+		type = MAIN
+		pos = 281,0
+		size = 640x480
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		is-visible = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+	elem "label4"
+		type = LABEL
+		pos = 48,24
+		size = 478x448
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = ""
+		text = ""
+		image = 'Lojas.dmi'
+	elem "label13"
+		type = LABEL
+		pos = 51,445
+		size = 60x24
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		border = line
+		saved-params = ""
+		text = "Comprar"
+
